@@ -1,0 +1,365 @@
+﻿Lender,Lender's Reference,Rate Type,Rate,Initial Period,Revert Rate,Max LTV,Cashback,Min Loan,Max Loan,Product Code,Valuation Fee,Upfront Fee,Arrangement Fee,TT,Exit Fee,Customer Type,Purchase Scheme
+Bluestone,CLEAR,Fixed,5.99%,24 Months,7.80%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 5.99 Revert 7.8 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.04%,24 Months,7.80%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.04 Revert 7.8 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.14%,24 Months,7.95%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.14 Revert 7.95 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.19%,24 Months,8.05%,80.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.19 Revert 8.05 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.84%,24 Months,8.15%,85.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.84 Revert 8.15 85 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.34%,24 Months,8.35%,90.00%,£0.00,"£50,000.00","£400,000.00",Clear 7.34 Revert 8.35 90 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.79%,60 Months,7.80%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 5.79 Revert 7.8 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.84%,60 Months,7.80%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 5.84 Revert 7.8 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.89%,60 Months,7.95%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 5.89 Revert 7.95 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.94%,60 Months,8.05%,80.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 5.94 Revert 8.05 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.54%,60 Months,8.15%,85.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.54 Revert 8.15 85 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.04%,60 Months,8.35%,90.00%,£0.00,"£50,000.00","£400,000.00",Clear 7.04 Revert 8.35 90 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.64%,24 Months,8.45%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.64 Revert 8.45 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.69%,24 Months,8.45%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.69 Revert 8.45 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.79%,24 Months,8.60%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.79 Revert 8.6 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.84%,24 Months,8.70%,80.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.84 Revert 8.7 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.49%,24 Months,8.80%,85.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 7.49 Revert 8.8 85 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.99%,24 Months,9.00%,90.00%,£0.00,"£50,000.00","£400,000.00",Clear 7.99 Revert 9 90 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.14%,60 Months,8.45%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.14 Revert 8.45 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.19%,60 Months,8.45%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.19 Revert 8.45 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.24%,60 Months,8.60%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.24 Revert 8.6 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.29%,60 Months,8.70%,80.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.29 Revert 8.7 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.89%,60 Months,8.80%,85.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.89 Revert 8.8 85 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.39%,60 Months,9.00%,90.00%,£0.00,"£50,000.00","£400,000.00",Clear 7.39 Revert 9 90 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.99%,24 Months,7.80%,65.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 5.99 Revert 7.8 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.04%,24 Months,7.80%,70.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 6.04 Revert 7.8 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.14%,24 Months,7.95%,75.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 6.14 Revert 7.95 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.19%,24 Months,8.05%,80.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 6.19 Revert 8.05 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.84%,24 Months,8.15%,85.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 6.84 Revert 8.15 85 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.34%,24 Months,8.35%,90.00%,£500.00,"£50,000.00","£400,000.00",Clear 7.34 Revert 8.35 90 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.79%,60 Months,7.80%,65.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 5.79 Revert 7.8 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.84%,60 Months,7.80%,70.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 5.84 Revert 7.8 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.89%,60 Months,7.95%,75.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 5.89 Revert 7.95 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,5.94%,60 Months,8.05%,80.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 5.94 Revert 8.05 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,6.54%,60 Months,8.15%,85.00%,£500.00,"£50,000.00","£1,000,000.00",Clear 6.54 Revert 8.15 85 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR,Fixed,7.04%,60 Months,8.35%,90.00%,£500.00,"£50,000.00","£400,000.00",Clear 7.04 Revert 8.35 90 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,CLEAR - RTB,Fixed,6.29%,60 Months,7.80%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.29 Revert 7.8 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.29%,60 Months,7.80%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.29 Revert 7.8 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.34%,60 Months,7.80%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.34 Revert 7.8 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.34%,60 Months,7.80%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.34 Revert 7.8 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.39%,60 Months,7.95%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.39 Revert 7.95 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.39%,60 Months,7.95%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.39 Revert 7.95 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.64%,60 Months,8.45%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.64 Revert 8.45 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.64%,60 Months,8.45%,65.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.64 Revert 8.45 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.69%,60 Months,8.45%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.69 Revert 8.45 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.69%,60 Months,8.45%,70.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.69 Revert 8.45 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.74%,60 Months,8.60%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.74 Revert 8.6 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,CLEAR - RTB,Fixed,6.74%,60 Months,8.60%,75.00%,£0.00,"£50,000.00","£1,000,000.00",Clear 6.74 Revert 8.6 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA Insolvency,Fixed,7.09%,24 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.09% Revert 7.94 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.09%,24 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.09 Revert 7.94 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.14%,24 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.14% Revert 7.94 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.14%,24 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.14 Revert 7.94 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.19%,24 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.19% Revert 8.1 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.19%,24 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.19 Revert 8.1 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.24%,24 Months,8.20%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.24% Revert 8.2 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.24%,24 Months,8.20%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.24 Revert 8.2 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.89%,24 Months,8.35%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.89% Revert 8.35 85 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.89%,24 Months,8.35%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.35 85 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.74%,24 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.74% Revert 8.59 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.74%,24 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.74 Revert 8.59 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.79%,24 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.79% Revert 8.59 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.79%,24 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.79 Revert 8.59 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.84%,24 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.84% Revert 8.75 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.84%,24 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.84 Revert 8.75 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.89%,24 Months,8.85%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.89% Revert 8.85 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.89%,24 Months,8.85%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.85 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,8.54%,24 Months,9.00%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 8.54% Revert 9 85 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,7.54%,24 Months,9.00%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.54 Revert 9 85 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.24%,60 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.24% Revert 8.59 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.24%,60 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.24 Revert 8.59 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.29%,60 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.29% Revert 8.59 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.29%,60 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.29 Revert 8.59 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.34%,60 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.34% Revert 8.75 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.34%,60 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.34 Revert 8.75 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.44%,60 Months,8.85%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.44% Revert 8.85 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.44%,60 Months,8.85%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.44 Revert 8.85 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.94%,60 Months,9.00%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.94% Revert 9 85 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.94%,60 Months,9.00%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.94 Revert 9 85 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.09%,24 Months,7.94%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.09% Revert 7.94 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.09%,24 Months,7.94%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.09 Revert 7.94 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.14%,24 Months,7.94%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.14% Revert 7.94 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.14%,24 Months,7.94%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.14 Revert 7.94 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.19%,24 Months,8.10%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.19% Revert 8.1 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.19%,24 Months,8.10%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.19 Revert 8.1 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.24%,24 Months,8.20%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.24% Revert 8.2 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.24%,24 Months,8.20%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.24 Revert 8.2 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.89%,24 Months,8.15%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.89% Revert 8.15 85 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.89%,24 Months,8.15%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.15 85 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,6.89%,60 Months,7.94%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.89% Revert 7.94 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.89%,60 Months,7.94%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 5.89 Revert 7.94 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,6.94%,60 Months,7.94%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.94% Revert 7.94 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.94%,60 Months,7.94%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 5.94 Revert 7.94 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,6.99%,60 Months,8.10%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.99% Revert 8.1 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.99%,60 Months,8.10%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 5.99 Revert 8.1 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.09%,60 Months,8.20%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.09% Revert 8.2 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.09%,60 Months,8.20%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.09 Revert 8.2 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.59%,60 Months,8.35%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.59% Revert 8.35 85 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.59%,60 Months,8.35%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.59 Revert 8.35 85 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.74%,24 Months,8.59%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.74% Revert 8.59 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.74%,24 Months,8.59%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.74 Revert 8.59 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.79%,24 Months,8.59%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.79% Revert 8.59 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.79%,24 Months,8.59%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.79 Revert 8.59 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.84%,24 Months,8.75%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.84% Revert 8.75 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.84%,24 Months,8.75%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.84 Revert 8.75 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.89%,24 Months,8.85%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.89% Revert 8.85 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.89%,24 Months,8.85%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.85 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,8.54%,24 Months,9.00%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 8.54% Revert 9 85 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,7.54%,24 Months,9.00%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.54 Revert 9 85 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.24%,60 Months,8.59%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.24% Revert 8.59 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.24%,60 Months,8.59%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.24 Revert 8.59 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.29%,60 Months,8.59%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.29% Revert 8.59 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.29%,60 Months,8.59%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.29 Revert 8.59 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.34%,60 Months,8.75%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.34% Revert 8.75 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.34%,60 Months,8.75%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.34 Revert 8.75 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.44%,60 Months,8.85%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.44% Revert 8.85 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.44%,60 Months,8.85%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.44 Revert 8.85 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.94%,60 Months,9.00%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 7.94% Revert 9 85 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.94%,60 Months,9.00%,85.00%,£500.00,"£50,000.00","£1,000,000.00",AAA 6.94 Revert 9 85 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA - RTB,Fixed,6.54%,60 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.54 Revert 7.94 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.54%,60 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.54 Revert 7.94 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.59%,60 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.59 Revert 7.94 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.59%,60 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.59 Revert 7.94 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.64%,60 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.64 Revert 8.1 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.64%,60 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.64 Revert 8.1 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.89%,60 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.59 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.89%,60 Months,8.59%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.89 Revert 8.59 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.94%,60 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.94 Revert 8.59 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.94%,60 Months,8.59%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.94 Revert 8.59 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.99%,60 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.99 Revert 8.75 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA - RTB,Fixed,6.99%,60 Months,8.75%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.99 Revert 8.75 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA Insolvency,Fixed,7.49%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.49% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.49%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.49 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.54%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.54% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.54%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.54 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.59%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.59% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.59%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.59 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.69%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.69% Revert 5.5 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.69%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.69 Revert 5.5 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.94%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.94% Revert 5.5 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.94%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 80 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.39%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.39% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.39%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.39 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.44%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.44% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.44%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.44 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.49%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.49% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.49%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.49 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.59%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.59% Revert 5.5 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.59%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.59 Revert 5.5 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.79%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.79% Revert 5.5 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.79%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.79 Revert 5.5 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.14%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.14% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.14%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.14 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.19%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.19% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.19%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.19 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.24%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.24% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.24%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.24 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.34%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.34% Revert 5.5 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.34%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.34 Revert 5.5 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.74%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.74% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.74%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.74 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.79%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.79% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.79%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.79 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.84%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.84% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.84%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.84 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.94%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.94% Revert 5.5 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.94%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.14%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.14% Revert 5.5 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.14%,60 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.14 Revert 5.5 80 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.49%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.49% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.49%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.49 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.54%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.54% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.54%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.54 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.59%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.59% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.59%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.59 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.69%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.69% Revert 5.5 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.69%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.69 Revert 5.5 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.94%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.94% Revert 5.5 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.94%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 80 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.39%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.39% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.39%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.39 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.44%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.44% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.44%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.44 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.49%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.49% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.49%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.49 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.59%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.59% Revert 5.5 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.59%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.59 Revert 5.5 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.79%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.79% Revert 5.5 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.79%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.79 Revert 5.5 80 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.14%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.14% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.14%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.14 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.19%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.19% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.19%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.19 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.24%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.24% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.24%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.24 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.34%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.34% Revert 5.5 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.34%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.34 Revert 5.5 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.59%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.59% Revert 5.5 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.59%,24 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.59 Revert 5.5 80 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.74%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.74% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.74%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.74 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.79%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.79% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.79%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.79 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.84%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.84% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.84%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.84 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,7.94%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.94% Revert 5.5 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,6.94%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.14%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 8.14% Revert 5.5 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.14%,60 Months,5.50%,80.00%,£500.00,"£50,000.00","£1,000,000.00",AA 7.14 Revert 5.5 80 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA - RTB,Fixed,6.84%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.84 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,6.84%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.84 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,6.89%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.89 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,6.89%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.89 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,6.94%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,6.94%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 6.94 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.19%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.19 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.19%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.19 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.24%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.24 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.24%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.24 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.29%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.29 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AA - RTB,Fixed,7.29%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.29 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A Insolvency,Fixed,7.69%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.69% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.69%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.69 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.74%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.74% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.74%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.74 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.79%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.79% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.79%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.79 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.84%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.84% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.84%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.84 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.59%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.59% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.59%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.59 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.64%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.64% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.64%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.64 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.69%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.69% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.69%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.69 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.74%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.74% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.74%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.74 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.34%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.34% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.34%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.34 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.39%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.39% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.39%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.39 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.44%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.44% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.44%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.44 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.49%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.49% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.49%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.49 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.94%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.94% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.94%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.94 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.99%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.99% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.99%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 6.99 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.04%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.04% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.04%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.04 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.09%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 8.09% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.09%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.09 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.69%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.69% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.69%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.69 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.74%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.74% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.74%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.74 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.79%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.79% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.79%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.79 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.84%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.84% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.84%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.84 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.59%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.59% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.59%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.59 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.64%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.64% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.64%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.64 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.69%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.69% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.69%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.69 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.34%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.34% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.34%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.34 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.39%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.39% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.39%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.39 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.44%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.44% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.44%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.44 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.49%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.49% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.49%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.49 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.94%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.94% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.94%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.94 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,7.99%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.99% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.99%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.99 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.04%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.04% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.04%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.04 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A Insolvency,Fixed,8.09%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 8.09% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,7.09%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.09 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A - RTB,Fixed,7.04%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.04 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.04%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.04 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.09%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.09 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.09%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.09 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.14%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.14 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.14%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.14 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.39%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.39 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.39%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.39 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.44%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.44 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.44%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.44 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.69%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.69 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A - RTB,Fixed,7.69%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",A 7.69 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB Insolvency,Fixed,7.89%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.89% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.89%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 6.89 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.94%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.94% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.94%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 6.94 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.79%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.79% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.79%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 6.79 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.84%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.84% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.84%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 6.84 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.54%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.54% Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.54%,24 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.54 Revert 5.5 65 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.59%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.59% Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.59%,24 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 70 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.59%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.59% Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.59%,24 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 75 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.14%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.14% Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.14%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.14 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.19%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.19% Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.19%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.19 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.19%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 8.19% Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.19%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.19 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.89%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.89% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.89%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.89 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.94%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.94% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.94%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.94 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.94%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.94% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.94%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.94 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.79%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.79% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.79%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.79 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.84%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.84% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.84%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.84 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,7.84%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.84% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,6.84%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 6.84 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.54%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.54% Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.54%,24 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.54 Revert 5.5 65 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.59%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.59% Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.59%,24 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 70 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.59%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.59% Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.59%,24 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 75 24 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.14%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.14% Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.14%,60 Months,5.50%,65.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.14 Revert 5.5 65 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.19%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.19% Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.19%,60 Months,5.50%,70.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.19 Revert 5.5 70 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB Insolvency,Fixed,8.19%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 8.19% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB,Fixed,7.19%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",BBB 7.19 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB - RTB,Fixed,7.24%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.24 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.24%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.24 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.29%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.29 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.29%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.29 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.29%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.29 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.29%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.29 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.59%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.59%,60 Months,5.50%,65.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.59 Revert 5.5 65 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.64%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.64 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.64%,60 Months,5.50%,70.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.64 Revert 5.5 70 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,AAA Insolvency,Fixed,6.89%,60 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.89% Revert 7.94 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.89%,60 Months,7.94%,65.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 5.89 Revert 7.94 65 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,6.94%,60 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.94% Revert 7.94 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.94%,60 Months,7.94%,70.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 5.94 Revert 7.94 70 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,6.99%,60 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.99% Revert 8.1 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,5.99%,60 Months,8.10%,75.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 5.99 Revert 8.1 75 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.09%,60 Months,8.20%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.09% Revert 8.2 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.09%,60 Months,8.20%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.09 Revert 8.2 80 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA Insolvency,Fixed,7.59%,60 Months,8.35%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 7.59% Revert 8.35 85 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AAA,Fixed,6.59%,60 Months,8.35%,85.00%,£0.00,"£50,000.00","£1,000,000.00",AAA 6.59 Revert 8.35 85 60 Cashback 0,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA Insolvency,Fixed,8.59%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 8.59% Revert 5.5 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,AA,Fixed,7.59%,24 Months,5.50%,80.00%,£0.00,"£50,000.00","£1,000,000.00",AA 7.59 Revert 5.5 80 24 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,BBB - RTB,Fixed,7.64%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.64 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,BBB - RTB,Fixed,7.64%,60 Months,5.50%,75.00%,£0.00,"£50,000.00","£1,000,000.00",BBB 7.64 Revert 5.5 75 60 Cashback 0,£0.00,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bluestone,A Insolvency,Fixed,7.74%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 7.74% Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE
+Bluestone,A,Fixed,6.74%,60 Months,5.50%,75.00%,£500.00,"£50,000.00","£1,000,000.00",A 6.74 Revert 5.5 75 60 Cashback 500,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB,REMORTGAGE",NONE

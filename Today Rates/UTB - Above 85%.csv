@@ -1,0 +1,33 @@
+﻿Lender,Lender's Reference,Rate Type,Rate,Initial Period,Revert Rate,Max LTV,Cashback,Min Loan,Max Loan,Product Code,Valuation Fee,Upfront Fee,Arrangement Fee,TT,Exit Fee,Customer Type,Purchase Scheme
+United Trust Bank,Prime Plus,Fixed,6.29%,24 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,6.99%,24 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,6.59%,36 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,7.29%,36 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,6.15%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,6.79%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,7.69%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,7.89%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,6.89%,24 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,7.59%,24 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,6.79%,36 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,7.49%,36 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,6.89%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,7.39%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,8.19%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime,Fixed,8.49%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,"HOMEMOVER,FTB",NONE
+United Trust Bank,Prime Plus,Fixed,6.29%,24 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,6.99%,24 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,6.59%,36 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,7.29%,36 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,6.15%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,6.79%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,7.69%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime Plus,Fixed,7.89%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,6.89%,24 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,7.59%,24 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,6.79%,36 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,7.49%,36 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,6.89%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,7.39%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,8.19%,60 Months,8.00%,90.00%,£0.00,"£25,000.00","£750,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE
+United Trust Bank,Prime,Fixed,8.49%,60 Months,8.00%,95.00%,£0.00,"£25,000.00","£500,000.00",Not Available,£0.00,£0.00,"£1,495.00",£0.00,£0.00,REMORTGAGE,NONE

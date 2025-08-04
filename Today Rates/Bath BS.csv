@@ -1,0 +1,29 @@
+﻿Lender,Lender's Reference,Rate Type,Rate,Initial Period,Revert Rate,Max LTV,Cashback,Min Loan,Max Loan,Product Code,Valuation Fee,Upfront Fee,Arrangement Fee,TT,Exit Fee,Customer Type,Purchase Scheme
+Bath BS,"Residential 2 year fixed (retention, no fee)",Fixed,4.42%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF212,0,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,"Residential 5 year fixed (retention, no fee)",Fixed,4.44%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF213,0,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Shared Ownership 2 year fixed (retention only),Fixed,4.92%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF214,0,£0.00,£0.00,£0.00,£0.00,ALL,SHARED_OWNERSHIP
+Bath BS,Shared Ownership 5 year fixed (retention only),Fixed,4.95%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF215,0,£0.00,£0.00,£0.00,£0.00,ALL,SHARED_OWNERSHIP
+Bath BS,Credit Repair 5 year fixed,Fixed,5.35%,60 Months,7.59%,70.00%,£0.00,"£50,000.00","£500,000.00",RDF221,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential Rent-a-room 5 year fixed,Fixed,5.35%,60 Months,7.59%,85.00%,£0.00,"£50,000.00","£500,000.00",RDF225,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,Credit Repair 2 year fixed,Fixed,5.30%,24 Months,7.59%,70.00%,£0.00,"£50,000.00","£500,000.00",RDF220,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential Rent-a-room 2 year fixed,Fixed,5.30%,24 Months,7.59%,85.00%,£0.00,"£50,000.00","£500,000.00",RDF222,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,Residential Rent-a-room 2 year fixed,Fixed,5.50%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£500,000.00",RDF224,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,Residential Rent-a-room 5 year fixed,Fixed,5.55%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£500,000.00",RDF225,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,Residential 2 year fixed,Fixed,4.80%,24 Months,7.59%,80.00%,£0.00,"£50,000.00","£1,500,000.00",RDF216,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential 5 year fixed,Fixed,4.85%,60 Months,7.59%,80.00%,£0.00,"£50,000.00","£1,500,000.00",RDF217,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential 95% 2 year fixed,Fixed,5.20%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£650,000.00",RDF218,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,Residential 95% 5 year fixed,Fixed,5.15%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£650,000.00",RDF219,430,£0.00,£999.00,£0.00,£0.00,"HOMEMOVER,FTB",NONE
+Bath BS,"Residential 2 year fixed (retention, no fee)",Fixed,4.42%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF212,0,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,"Residential 5 year fixed (retention, no fee)",Fixed,4.44%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF213,0,£0.00,£0.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Shared Ownership 2 year fixed (retention only),Fixed,4.92%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF214,0,£0.00,£0.00,£0.00,£0.00,ALL,SHARED_OWNERSHIP
+Bath BS,Shared Ownership 5 year fixed (retention only),Fixed,4.95%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£1,500,000.00",RDF215,0,£0.00,£0.00,£0.00,£0.00,ALL,SHARED_OWNERSHIP
+Bath BS,Credit Repair 5 year fixed,Fixed,5.35%,60 Months,7.59%,70.00%,£0.00,"£50,000.00","£500,000.00",RDF221,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential Rent-a-room 5 year fixed,Fixed,5.35%,60 Months,7.59%,85.00%,£0.00,"£50,000.00","£500,000.00",RDF225,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
+Bath BS,Credit Repair 2 year fixed,Fixed,5.30%,24 Months,7.59%,70.00%,£0.00,"£50,000.00","£500,000.00",RDF220,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential Rent-a-room 2 year fixed,Fixed,5.30%,24 Months,7.59%,85.00%,£0.00,"£50,000.00","£500,000.00",RDF222,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
+Bath BS,Residential Rent-a-room 2 year fixed,Fixed,5.50%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£500,000.00",RDF224,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
+Bath BS,Residential Rent-a-room 5 year fixed,Fixed,5.55%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£500,000.00",RDF225,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
+Bath BS,Residential 2 year fixed,Fixed,4.80%,24 Months,7.59%,80.00%,£0.00,"£50,000.00","£1,500,000.00",RDF216,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential 5 year fixed,Fixed,4.85%,60 Months,7.59%,80.00%,£0.00,"£50,000.00","£1,500,000.00",RDF217,430,£0.00,£999.00,£0.00,£0.00,ALL,RIGHT_TO_BUY
+Bath BS,Residential 95% 2 year fixed,Fixed,5.20%,24 Months,7.59%,95.00%,£0.00,"£50,000.00","£650,000.00",RDF218,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
+Bath BS,Residential 95% 5 year fixed,Fixed,5.15%,60 Months,7.59%,95.00%,£0.00,"£50,000.00","£650,000.00",RDF219,430,£0.00,£999.00,£0.00,£0.00,REMORTGAGE,NONE
