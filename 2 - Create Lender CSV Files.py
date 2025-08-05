@@ -3,6 +3,12 @@ import pandas as pd
 import os
 import re
 
+# ------------------------
+# Load config
+# ------------------------
+with open("config.json") as f:
+    config = json.load(f)
+
 # Define a mapping of fields to include and their corresponding column names
 field_mapping = {
     "lender": "Lender",
@@ -67,9 +73,11 @@ def load_json_data(file_path):
 
     return data
 
-# Load data
-purchase_data = load_json_data(r"/Users/mattpj/projects/rates_new/rates/TODAY_purchase_rates.json")
-remo_data     = load_json_data(r"/Users/mattpj/projects/rates_new/rates/TODAY_remo_rates.json")
+# ------------------------
+# Use config paths
+# ------------------------
+purchase_data = load_json_data(config["paths"]["purchase_json"])
+remo_data     = load_json_data(config["paths"]["remo_json"])
 
 # Mark purchase/remo
 for prod in purchase_data:
