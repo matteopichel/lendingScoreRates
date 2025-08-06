@@ -35,6 +35,10 @@ specified_lenders = [
 
 normalized_specified_lenders = {l.lower().strip() for l in specified_lenders}
 
+print("Purchase JSON path:", config["paths"]["purchase_json"])
+print("Remortgage JSON path:", config["paths"]["remo_json"])
+
+
 def load_json_data(file_path):
     """Load JSON data from a given file path and flatten numeric wrappers."""
     if not os.path.exists(file_path):
@@ -43,6 +47,7 @@ def load_json_data(file_path):
     with open(file_path) as json_file:
         raw = json.load(json_file)
     data = raw if isinstance(raw, list) else [raw]
+
     for prod in data:
     # Flatten numeric wrappers for general fields
         for k in ("cashback", "revertRate", "initialRateValue"):
@@ -953,7 +958,10 @@ df_utb_ftb = df_utb_ftb[df_utb_ftb["Lender's Reference"] != "Near Prime"]
 
 df = df_others.copy()
 
-output_dir = r"/Users/mattpj/projects/rates_new/rates/Today Rates"
+output_dir = config.get("today_folder")
+if not output_dir:
+    raise ValueError("today_folder not defined in config.json")
+
 os.makedirs(output_dir, exist_ok=True)
 
 if not df_utb_above.empty:

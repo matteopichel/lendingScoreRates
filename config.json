@@ -1,18 +1,18 @@
 {
   "json_files": [
     {
-      "today": "TODAY_purchase_rates.json",
-      "yesterday": "YESTERDAY_purchase_rates.json"
+      "today": "/Users/mattpj/projects/rates_new/data/TODAY_purchase_rates.json",
+      "yesterday": "/Users/mattpj/projects/rates_new/data/YESTERDAY_purchase_rates.json"
     },
     {
-      "today": "TODAY_remo_rates.json",
-      "yesterday": "YESTERDAY_remo_rates.json"
+      "today": "/Users/mattpj/projects/rates_new/data/TODAY_remo_rates.json",
+      "yesterday": "/Users/mattpj/projects/rates_new/data/YESTERDAY_remo_rates.json"
     }
   ],
-  "today_folder": "/Users/mattpj/projects/rates_new/rates/Today Rates",
-  "yesterday_folder": "/Users/mattpj/projects/rates_new/rates/Yesterday Rates",
+  "today_folder": "/Users/mattpj/projects/rates_new/data/Today Rates",
+  "yesterday_folder": "/Users/mattpj/projects/rates_new/data/Yesterday Rates",
   "paths": {
-    "purchase_json": "/Users/mattpj/projects/rates_new/rates/TODAY_purchase_rates.json",
-    "remo_json": "/Users/mattpj/projects/rates_new/rates/TODAY_remo_rates.json"
+    "purchase_json": "/Users/mattpj/projects/rates_new/data/TODAY_purchase_rates.json",
+    "remo_json": "/Users/mattpj/projects/rates_new/data/TODAY_remo_rates.json"
   }
 }
